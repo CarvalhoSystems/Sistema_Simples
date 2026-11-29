@@ -19,8 +19,8 @@ function getDadosEstabelecimento() {
   return {
     nome: tenant?.nomeEstabelecimento || "System PDV",
     endereco: "Seu endereço aqui",
-    cnpj: "00.000.000/0001-00",
-    telefone: "(11) 0000-0000",
+    cnpj: tenant?.cnpj || "00.000.000/0001-00",
+    telefone: "(11) 00000-0000",
   };
 }
 
