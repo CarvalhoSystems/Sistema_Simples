@@ -519,6 +519,12 @@ export default function AdminClientes() {
                   cor: "bg-gray-100 text-gray-800",
                   icon: "fa-times-circle",
                 },
+                {
+                  id: "bloqueado",
+                  label: "bloquear",
+                  cor: "bg-gray-100 text-gray-800",
+                  icon: "fan-block",
+                },
               ].map((status) => (
                 <button
                   key={status.id}
